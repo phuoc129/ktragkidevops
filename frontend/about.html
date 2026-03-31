@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About – Midterm DevOps App</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Segoe UI',sans-serif; background:#0f172a; color:#e2e8f0; min-height:100vh; }
+    header { background:linear-gradient(135deg,#1e40af,#7c3aed); padding:20px 40px; display:flex; align-items:center; justify-content:space-between; box-shadow:0 4px 20px rgba(0,0,0,.4); }
+    header h1 { font-size:1.5rem; font-weight:700; }
+    header span { font-size:.85rem; opacity:.8; }
+    nav { background:#1e293b; display:flex; gap:4px; padding:10px 40px; border-bottom:1px solid #334155; }
+    nav a { color:#94a3b8; padding:8px 20px; border-radius:6px; text-decoration:none; font-size:.95rem; transition:all .2s; }
+    nav a:hover { background:#334155; color:#e2e8f0; }
+    nav a.active { background:#3b82f6; color:#fff; }
+    .container { max-width:680px; margin:40px auto; padding:0 20px; }
+    .card {
+      background:#1e293b; border-radius:16px; padding:44px;
+      border:1px solid #334155; text-align:center;
+    }
+    .avatar {
+      width:90px; height:90px; background:linear-gradient(135deg,#3b82f6,#8b5cf6);
+      border-radius:50%; display:flex; align-items:center; justify-content:center;
+      font-size:2.5rem; margin:0 auto 24px;
+    }
+    .card h2 { font-size:1.9rem; margin-bottom:10px; }
+    .badge {
+      display:inline-block; background:#3b82f620; border:1px solid #3b82f6;
+      color:#93c5fd; padding:4px 16px; border-radius:20px; font-size:.85rem; margin:4px;
+    }
+    .info-grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:30px; }
+    .info-item { background:#0f172a; border-radius:10px; padding:18px; border:1px solid #334155; text-align:left; }
+    .info-item label { font-size:.72rem; color:#64748b; text-transform:uppercase; letter-spacing:1px; }
+    .info-item p { font-size:1.05rem; margin-top:5px; font-weight:600; }
+  </style>
+</head>
+<body>
+<header><h1>🚀 Midterm DevOps App</h1><span>FastAPI + MySQL + Docker</span></header>
+<nav>
+  <a href="/">📋 Tasks</a>
+  <a href="/about" class="active">👤 About</a>
+  <a href="/health">💚 Health</a>
+</nav>
+<div class="container">
+  <div class="card">
+    <div class="avatar">🎓</div>
+    <h2>Nguyễn Thanh Phước</h2>
+    <div style="margin-top:10px;">
+      <span class="badge">MSSV: 2251220061</span>
+      <span class="badge">Lớp: 22CT2</span>
+    </div>
+    <div class="info-grid">
+      <div class="info-item"><label>Họ và tên</label><p>Nguyễn Thanh Phước</p></div>
+      <div class="info-item"><label>Mã số sinh viên</label><p>2251220061</p></div>
+      <div class="info-item"><label>Lớp</label><p>22CT2</p></div>
+      <div class="info-item"><label>Môn học</label><p>DevOps</p></div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
